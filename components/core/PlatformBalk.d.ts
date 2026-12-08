@@ -9,10 +9,10 @@ export interface PlatformBalkMenuItem {
 }
 
 /**
- * Gedeelde platformbalk voor hub, gids en VIA | Collect (vic-platform#61).
+ * Gedeelde platformbalk voor de hub, de Fieldguide en de Sessionrecorder (vic-platform#61).
  */
 export interface PlatformBalkProps {
-  /** Appnaam naast het VIC-beeldmerk (bv. "Innovatieveld", "VIA | Collect").
+  /** Appnaam naast het VIC-beeldmerk (bv. "Fieldguide", "Sessionrecorder").
    * Optioneel — valt als eerste weg op een smal scherm. Logo en accountrondje
    * blijven altijd staan. */
   appNaam?: string;
@@ -25,11 +25,11 @@ export interface PlatformBalkProps {
   uitlogUrl?: string;
   /** Callback voor uitloggen — heeft voorrang op `uitlogUrl` (rendert
    * "Uitloggen" dan als <button>). Voor apps met een eigen uitlogstap vóór de
-   * navigatie (bv. VIA | Collect's /auth/logout-aanroep). */
+   * navigatie (bv. de /auth/logout-aanroep van de Sessionrecorder). */
   onUitloggen?: () => void;
   /** App-eigen items in het accountmenu, tussen naam/e-mailadres en
-   * "Uitloggen" (bv. "Beheer" in de gids, "Wachtwoord wijzigen" in
-   * VIA | Collect). */
+   * "Uitloggen" (bv. "Beheer" in de Fieldguide, "Wachtwoord wijzigen" in
+   * de Sessionrecorder). */
   menuExtras?: PlatformBalkMenuItem[];
   /** URL van de hub — logo-klik gaat hier altijd naartoe. Default:
    * 'https://veenweiden.online'. */

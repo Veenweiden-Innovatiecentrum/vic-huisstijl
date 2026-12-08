@@ -208,7 +208,7 @@ Een werkend voorbeeld met beide componenten (echt gerenderd, niet nagebouwd in C
 staat in [`voorbeeld/index.html`](voorbeeld/index.html), sectie "Componenten".
 
 **`PlatformBalk`** (props uit `components/core/PlatformBalk.d.ts`) — de gedeelde
-bovenbalk voor hub, gids en VIA | Collect (vic-platform#61): VIC-beeldmerk +
+bovenbalk voor de hub, de Fieldguide en de Sessionrecorder (vic-platform#61): VIC-beeldmerk +
 optionele appnaam links (appnaam valt als eerste weg op een smal scherm; logo en
 accountrondje blijven altijd staan), een `children`-slot in het midden voor
 app-eigen knoppen, en uiterst rechts een rondje met initialen dat uitklapt naar
@@ -216,7 +216,7 @@ naam/e-mailadres, optionele menu-extra's en uitloggen:
 
 | Prop | Type | Default | Omschrijving |
 |---|---|---|---|
-| `appNaam` | `string` | — | Naast het beeldmerk (bv. "Innovatieveld"). Valt als eerste weg op een smal scherm |
+| `appNaam` | `string` | — | Naast het beeldmerk (bv. "Fieldguide"). Valt als eerste weg op een smal scherm |
 | `naam` | `string` | — | Naam van de ingelogde gebruiker, boven in het accountmenu |
 | `email` | `string` | — | E-mailadres, onder de naam in het accountmenu |
 | `uitlogUrl` | `string` | — | Gebruikt als er geen `onUitloggen` is opgegeven — rendert "Uitloggen" als `<a href>` |
@@ -236,7 +236,7 @@ UMD-voorbeeld hieronder). Toegankelijk: `aria-haspopup`/`aria-expanded` op de
 accountknop, Escape sluit het menu (focus terug naar de knop), een klik buiten het
 menu sluit het, zichtbare focus (`:focus-visible`) op zowel de accountknop als de
 menu-items, en alles is met het toetsenbord te bedienen. Drie gebruiksvoorbeelden
-(hub zonder appknoppen, gids met taalknop, VIA | Collect met navigatie) staan in
+(hub zonder appknoppen, Fieldguide met taalknop, Sessionrecorder met navigatie) staan in
 `components/core/PlatformBalk.prompt.md` en, echt gerenderd, in
 [`voorbeeld/index.html`](voorbeeld/index.html), sectie "PlatformBalk".
 

@@ -1,4 +1,4 @@
-Gedeelde platformbalk voor hub, gids en VIA | Collect (vic-platform#61): VIC-beeldmerk + optionele appnaam links (appnaam valt als eerste weg op een smal scherm), een `children`-slot in het midden voor app-eigen knoppen, en uiterst rechts een rondje met initialen dat uitklapt naar naam/e-mailadres, optionele menu-extra's en uitloggen. Logo-klik gaat altijd naar de hub. Plain React, geen framework-specifieke imports — werkt zowel in Next.js (hub, gids) als in Vite (VIA | Collect).
+Gedeelde platformbalk voor de hub, de Fieldguide en de Sessionrecorder (vic-platform#61): VIC-beeldmerk + optionele appnaam links (appnaam valt als eerste weg op een smal scherm), een `children`-slot in het midden voor app-eigen knoppen, en uiterst rechts een rondje met initialen dat uitklapt naar naam/e-mailadres, optionele menu-extra's en uitloggen. Logo-klik gaat altijd naar de hub. Plain React, geen framework-specifieke imports — werkt zowel in Next.js (hub, Fieldguide) als in Vite (Sessionrecorder).
 
 **Hub** — geen appnaam, geen app-eigen knoppen:
 
@@ -10,11 +10,11 @@ Gedeelde platformbalk voor hub, gids en VIA | Collect (vic-platform#61): VIC-bee
 />
 ```
 
-**Innovatieveld-gids** — appnaam, taalknop en (voor wie de rol heeft) Beheer als menu-extra:
+**Fieldguide** — appnaam, taalknop en (voor wie de rol heeft) Beheer als menu-extra:
 
 ```jsx
 <PlatformBalk
-  appNaam="Innovatieveld"
+  appNaam="Fieldguide"
   naam={naam}
   email={email}
   uitlogUrl="/api/auth/signout"
@@ -24,17 +24,17 @@ Gedeelde platformbalk voor hub, gids en VIA | Collect (vic-platform#61): VIC-bee
 </PlatformBalk>
 ```
 
-**VIA | Collect** — appnaam, eigen navigatie als `children`, "Wachtwoord wijzigen" als menu-extra en een callback-uitlogstap (eigen `/auth/logout`-aanroep vóór de navigatie):
+**Sessionrecorder** — appnaam, eigen navigatie als `children`, "Wachtwoord wijzigen" als menu-extra en een callback-uitlogstap (eigen `/auth/logout`-aanroep vóór de navigatie):
 
 ```jsx
 <PlatformBalk
-  appNaam="VIA | Collect"
+  appNaam="Sessionrecorder"
   naam={naam}
   email={email}
   onUitloggen={() => void uitloggen()}
   menuExtras={[{ label: 'Wachtwoord wijzigen', onClick: () => setWachtwoordOpen(true) }]}
 >
-  <button type="button" onClick={() => onNav('collect')}>VIA | collect</button>
+  <button type="button" onClick={() => onNav('collect')}>Sessionrecorder</button>
   <button type="button" onClick={() => onNav('handleiding')}>Handleiding</button>
 </PlatformBalk>
 ```
