@@ -26,3 +26,10 @@ scherm van 1,90 meter breed op een meter afstand.
 
 De klassen waar het thema op werkt staan onderaan `scherm.css`. Verander ze niet in een applicatie zonder het
 thema mee te nemen.
+
+## Het logo
+
+In de balk staat alleen het beeldmerk, in de versie voor donker: `assets/logo/VIC_Beeldmerk-op-donker.svg`.
+De V en de punt houden hun eigen groen en rood, het blauwe "ic" is wit. Het handboek schrijft op donker een
+helemaal wit logo voor (`VIC_Beeldmerk-wit.svg`); Tim koos op 15 december 2026 bewust voor deze versie, omdat het
+scherm zwart is en geen donkerblauw, en het witte logo daarop vlak oogt.
