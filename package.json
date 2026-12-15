@@ -22,7 +22,8 @@
       "default": "./components/core/index.js"
     },
     "./components/components.css": "./components/core/components.css",
-    "./package.json": "./package.json"
+    "./package.json": "./package.json",
+    "./scherm/scherm.css": "./scherm/scherm.css"
   },
   "files": [
     "styles.css",
@@ -38,7 +39,9 @@
     "components/core/components.css",
     "scripts/check-tokens.mjs",
     "scripts/check-components.mjs",
-    "bron/handboek-tekst.md"
+    "bron/handboek-tekst.md",
+    "scherm/",
+    "assets/icons/heroicons/"
   ],
   "sideEffects": [
     "**/*.css"
