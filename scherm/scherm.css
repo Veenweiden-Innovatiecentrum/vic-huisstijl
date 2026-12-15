@@ -66,6 +66,8 @@ html,body,#stage,.bar{background:var(--achter)}
 .second-bar .teller{display:inline-grid;place-items:center;min-width:30px;height:30px;border-radius:15px;font-size:17px;font-weight:700;padding:0 7px;background:var(--blue);color:#fff}
 .second-bar .teller.leeg,.second-bar .nieuw{display:none}
 .second-bar .nieuw:not(.uit)~.teller{background:var(--vic-red,#cd1719)}
+/* een kop is alleen de naam: geen bijtekst of label ernaast (zoals "1 item", "volgt", "alleen lezen"); Tim, 15 december */
+.col-head .count,.col-head .pill{display:none}
 /* geen stippellijn bij wat het team zelf open- of dichtzette */
 .col.door-team .strook,.col.door-team .hoofd{outline:none}
 /* het inklappijltje: alleen het icoon, zonder rand of rondje */
