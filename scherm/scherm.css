@@ -85,6 +85,15 @@ html,body,#stage,.bar{background:var(--achter)}
 .second-bar .chev .hi{width:30px;height:30px}
 .nieuw-plus{position:absolute;top:18px;right:84px;width:60px;height:60px;border:0;border-radius:50%;background:transparent;color:var(--blue);display:grid;place-items:center;padding:0;cursor:pointer}
 .nieuw-plus .hi{width:34px;height:34px}
+/* start vers: een knop in de kop van de chat, op de plek van het plusje in de inbox. Uit = grijs.
+   Na de eerste tik vraagt hij bevestiging (.vraagt): een blauw rondje met wit icoon dat rustig klopt. */
+.vers{position:absolute;top:18px;right:84px;width:60px;height:60px;border:0;border-radius:50%;background:transparent;color:var(--blue);display:grid;place-items:center;padding:0;cursor:pointer}
+.vers .hi{width:32px;height:32px}
+.vers:disabled{color:#a3a8af;cursor:default}
+.vers.vraagt{background:var(--blue);color:#fff;box-shadow:0 0 0 0 rgba(29,49,118,.45);animation:klop 1.6s ease-out infinite}
+@keyframes klop{0%{box-shadow:0 0 0 0 rgba(29,49,118,.45)}100%{box-shadow:0 0 0 14px rgba(29,49,118,0)}}
+@media (prefers-reduced-motion:reduce){.vers.vraagt{animation:none}}
+.col.dicht .vers{display:none}
 
 /* ---------- 4 · tekst op vier niveaus ---------- */
 .doc h1{font-size:46px;line-height:1.15;letter-spacing:.01em}
@@ -151,9 +160,9 @@ html,body,#stage,.bar{background:var(--achter)}
 .bericht small{display:block;margin-top:6px}
 .bericht.team small{text-align:right}
 /* onder de chat: het invulveld over de hele breedte, de knoppen naast elkaar met het icoon boven de tekst */
-.talk{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.talk{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
 .talk .veld{grid-column:1 / -1}
-.talk .btn{flex-direction:column;justify-content:center;gap:6px;min-height:104px;padding:10px 12px;text-align:center;font-size:20px;line-height:1.2;width:auto}
+.talk .btn{flex-direction:column;justify-content:center;gap:6px;min-height:88px;padding:10px 12px;text-align:center;font-size:20px;line-height:1.2;width:auto}
 .talk .btn .soon{margin-left:0;font-size:13px}
 
 /* ---------- het vlak sessie (Tim, 15 december) ----------
@@ -225,7 +234,7 @@ html,body,#stage,.bar{background:var(--achter)}
    Opbouw: #stage, .bar (.tabs, .tab, .meta, .pill), .cols, .col, .hoofd, .second(.up), .second-bar, .chev,
    .strook (.staand, .teller(.leeg), .nieuw(.uit)), .klap, .col-head (.count), .main, .empty.
    Inhoud: .card(.open), .card-top, .card-title, .card-meta, .card-body, .acts, .label, .log, .doc, .sheet.
-   Knoppen en velden: .btn(.primary), .soon, .veld (.ph, .rec-btn), .talk, .nieuw-plus.
+   Knoppen en velden: .btn(.primary), .soon, .veld (.ph, .rec-btn), .talk, .nieuw-plus, .vers(.vraagt).
    Chat: .stem.luistert|.spreekt|.wacht (.naam > b, .wave met 28 lege <i>), .berichten, .bericht.vg|.team.
    Sessie: .second.bezig|.fout, .flow-staat (.draai, .let), .flow-topic, .stappen (i.af, i.nu), .stap, .flow-zin(.bezig|.fout).
    Blik van buiten: .validator, .beeld(.leeg), .links (.naam, .over), .rechts (.label, .btn.profiel(.aan), .btn.vraag(.bezig)), .said(.old) (.meta).
