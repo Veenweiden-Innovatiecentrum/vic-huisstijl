@@ -69,6 +69,13 @@ html,body,#stage,.bar{background:var(--achter)}
 .second-bar .nieuw:not(.uit)~.teller{background:var(--vic-red,#cd1719)}
 /* een kop is alleen de naam: geen bijtekst of label ernaast (zoals "1 item", "volgt", "alleen lezen"); Tim, 15 december */
 .col-head .count,.col-head .pill{display:none}
+/* een open tweede vlak groeit mee met wat erin staat, tot een plafond; daarboven scrolt het zelf.
+   Het hoofdvlak houdt zo altijd minstens de helft. Een kolom is 1296 px hoog (1440 min de balk en de rand).
+   Plafond: de helft voor wat je naast het hoofdvlak leest (standaard), een kwart voor een vlak dat je alleen volgt
+   (klasse .kort, zoals de sessie). Tim, 15 december. */
+.second.up{max-height:639px}
+.second.up.kort{max-height:315px}
+.second.up .second-body{flex:1 1 auto;min-height:0;overflow-y:auto}
 /* geen stippellijn bij wat het team zelf open- of dichtzette */
 .col.door-team .strook,.col.door-team .hoofd{outline:none}
 /* het inklappijltje: alleen het icoon, zonder rand of rondje */
@@ -114,7 +121,8 @@ html,body,#stage,.bar{background:var(--achter)}
 /* ---------- 7 · de chat ---------- */
 /* het oog van VeenGoud: naam groot, de stem als smalle, rustige lijn; de toestand zit alleen in de beweging */
 .stem{flex:none;display:flex;align-items:center;gap:22px;background:var(--blue);color:#fff;border-radius:var(--r);padding:16px 22px;min-height:104px;box-shadow:var(--schaduw-op);overflow:hidden;min-width:0}
-.stem .naam b{font-size:var(--n1);line-height:1.05;letter-spacing:.01em;text-transform:uppercase}
+.stem{container-type:inline-size}
+.stem .naam b{font-size:min(var(--n1),13cqi);white-space:nowrap;line-height:1.05;letter-spacing:.01em;text-transform:uppercase}
 .wave{flex:0 1 200px;min-width:40px;margin-left:auto;height:34px;display:flex;align-items:center;justify-content:flex-end;gap:4px;overflow:hidden;opacity:.7}
 .wave i{display:block;flex:none;width:3px;height:100%;background:#fff;border-radius:3px;transform:scaleY(.06);transition:transform .2s}
 .stem.luistert .wave i{animation:adem 3.2s ease-in-out infinite}
