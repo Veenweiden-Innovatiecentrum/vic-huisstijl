@@ -52,10 +52,12 @@ html,body,#stage,.bar{background:var(--achter)}
 .second:not(.up) .second-bar b{font-size:calc(var(--n2) * .75)}
 /* de staande naam op een dichte strook: kleiner dan een open kop, altijd bovenaan, op de hoogte van de open koppen.
    Staat er iets in, dan staat er direct onder de naam een bolletje met het getal, even groot als de letters (variant B).
-   Voor nu altijd rood (Tim, 15 december). De losse stip .nieuw wordt niet getoond. */
+   Het getal telt wat nog ligt. Blauw als alles al gezien is; rood als er iets nieuws bij is, dat is als .nieuw aan staat
+   (Tim, 15 december). De stip .nieuw zelf wordt niet getoond; hij kleurt alleen het bolletje. */
 .strook{position:relative}
 .strook .staand{font-size:24px;margin-top:0;order:0}
-.strook .teller{order:1;position:static;min-width:30px;height:30px;border-radius:15px;font-size:17px;padding:0 7px;background:var(--vic-red,#cd1719);color:#fff}
+.strook .teller{order:1;position:static;min-width:30px;height:30px;border-radius:15px;font-size:17px;padding:0 7px;background:var(--blue);color:#fff}
+.strook .nieuw:not(.uit)~.teller{background:var(--vic-red,#cd1719)}
 .strook .nieuw{display:none}
 /* geen stippellijn bij wat het team zelf open- of dichtzette */
 .col.door-team .strook,.col.door-team .hoofd{outline:none}
