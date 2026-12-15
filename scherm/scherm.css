@@ -86,13 +86,10 @@ html,body,#stage,.bar{background:var(--achter)}
 .nieuw-plus{position:absolute;top:18px;right:84px;width:60px;height:60px;border:0;border-radius:50%;background:transparent;color:var(--blue);display:grid;place-items:center;padding:0;cursor:pointer}
 .nieuw-plus .hi{width:34px;height:34px}
 /* start vers: een knop in de kop van de chat, op de plek van het plusje in de inbox. Uit = grijs.
-   Na de eerste tik vraagt hij bevestiging (.vraagt): een blauw rondje met wit icoon dat rustig klopt. */
+   Loopt er een topic, dan vraagt een venster (.veil met .sheet) eerst of het zeker is. */
 .vers{position:absolute;top:18px;right:84px;width:60px;height:60px;border:0;border-radius:50%;background:transparent;color:var(--blue);display:grid;place-items:center;padding:0;cursor:pointer}
 .vers .hi{width:32px;height:32px}
 .vers:disabled{color:#a3a8af;cursor:default}
-.vers.vraagt{background:var(--blue);color:#fff;box-shadow:0 0 0 0 rgba(29,49,118,.45);animation:klop 1.6s ease-out infinite}
-@keyframes klop{0%{box-shadow:0 0 0 0 rgba(29,49,118,.45)}100%{box-shadow:0 0 0 14px rgba(29,49,118,0)}}
-@media (prefers-reduced-motion:reduce){.vers.vraagt{animation:none}}
 .col.dicht .vers{display:none}
 
 /* ---------- 4 · tekst op vier niveaus ---------- */
@@ -236,7 +233,7 @@ html,body,#stage,.bar{background:var(--achter)}
    Opbouw: #stage, .bar (.tabs, .tab, .meta, .pill), .cols, .col, .hoofd, .second(.up), .second-bar, .chev,
    .strook (.staand, .teller(.leeg), .nieuw(.uit)), .klap, .col-head (.count), .main, .empty.
    Inhoud: .card(.open), .card-top, .card-title, .card-meta, .card-body, .acts, .label, .log, .doc, .sheet.
-   Knoppen en velden: .btn(.primary), .soon, .veld (.ph, .rec-btn), .talk, .nieuw-plus, .vers(.vraagt).
+   Knoppen en velden: .btn(.primary), .soon, .veld (.ph, .rec-btn), .talk, .nieuw-plus, .vers.
    Chat: .stem.luistert|.spreekt|.wacht (.naam > b, .wave met 28 lege <i>), .berichten, .bericht.vg|.team.
    Sessie: .second.bezig|.fout, .flow-staat (.draai, .let), .flow-topic, .stappen (i.af, i.nu), .stap, .flow-zin(.bezig|.fout).
    Blik van buiten: .validator, .beeld(.leeg), .links (.naam, .over), .rechts (.label, .btn.profiel(.aan), .btn.vraag(.bezig)), .said(.old) (.meta).
