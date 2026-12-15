@@ -208,11 +208,11 @@ html,body,#stage,.bar{background:var(--achter)}
    De foto wordt naar links donkerder gemaakt zodat witte tekst leesbaar blijft. Daaronder .said: de reactie in alinea's. */
 .validator{background:#fff;border-radius:var(--r);overflow:hidden;box-shadow:var(--schaduw-op)}
 .validator .beeld{position:relative;isolation:isolate;display:flex;justify-content:space-between;align-items:stretch;gap:28px;min-height:250px;padding:22px 22px 22px 24px;background-color:var(--blue);background-position:center;background-size:cover;background-repeat:no-repeat}
-.validator .beeld:not(.leeg)::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,rgba(15,22,40,.82) 0%,rgba(15,22,40,.6) 55%,rgba(15,22,40,.35) 100%)}
+.validator .beeld:not(.leeg)::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,rgba(15,22,40,.72) 0%,rgba(15,22,40,.38) 45%,rgba(15,22,40,.12) 70%,rgba(15,22,40,.18) 100%)}
 .validator .links{flex:1;min-width:0;display:flex;flex-direction:column;align-items:flex-start;gap:14px}
 .validator .naam{font-size:var(--n2);font-weight:700;letter-spacing:.02em;text-transform:uppercase;line-height:1.2;color:#fff;background:var(--blue);padding:4px 16px;border-radius:10px}
 .validator .beeld.leeg .naam{padding-left:0;background:none}
-.validator .over{font-size:20px;line-height:1.4;color:#fff;max-width:34ch;text-shadow:0 1px 3px rgba(0,0,0,.4)}
+.validator .over{font-size:20px;line-height:1.4;color:#fff;max-width:34ch;text-shadow:0 1px 4px rgba(0,0,0,.6)}
 .validator .rechts{flex:none;width:300px;display:flex;flex-direction:column;align-items:stretch;gap:10px}
 .validator .rechts .label{font-size:var(--n4);font-weight:500;color:#dfe3ea;text-shadow:none;background:none;padding:0;text-transform:none;letter-spacing:0}
 .validator .btn{width:100%}
