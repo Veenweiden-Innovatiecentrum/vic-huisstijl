@@ -193,6 +193,34 @@ html,body,#stage,.bar{background:var(--achter)}
 .flow-zin .hi{width:28px;height:28px}
 @media (prefers-reduced-motion:reduce){.draai,.second.bezig .stappen i.nu{animation:none}.second.bezig:not(.up){animation:none;background:#b4bccd}}
 
+/* ---------- blik van buiten (Tim, 15 december) ----------
+   Per .validator één wit vlak. Bovenaan de foto (.beeld, als achtergrond; zonder foto .beeld.leeg in VIC-blauw) met
+   alles om te kiezen en te vragen: links .links (b.naam in een blauw vlakje, span.over in witte tekst), rechts .rechts
+   (span.label, button.btn.profiel per profiel, gekozen = .aan; button.btn.vraag, uit tot er een profiel gekozen is).
+   De foto wordt naar links donkerder gemaakt zodat witte tekst leesbaar blijft. Daaronder .said: de reactie in alinea's. */
+.validator{background:#fff;border-radius:var(--r);overflow:hidden;box-shadow:var(--schaduw-op)}
+.validator .beeld{position:relative;isolation:isolate;display:flex;justify-content:space-between;align-items:stretch;gap:28px;min-height:250px;padding:22px 22px 22px 24px;background-color:var(--blue);background-position:center;background-size:cover;background-repeat:no-repeat}
+.validator .beeld:not(.leeg)::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,rgba(15,22,40,.82) 0%,rgba(15,22,40,.6) 55%,rgba(15,22,40,.35) 100%)}
+.validator .links{flex:1;min-width:0;display:flex;flex-direction:column;align-items:flex-start;gap:14px}
+.validator .naam{font-size:var(--n2);font-weight:700;letter-spacing:.02em;text-transform:uppercase;line-height:1.2;color:#fff;background:var(--blue);padding:4px 16px;border-radius:10px}
+.validator .beeld.leeg .naam{padding-left:0;background:none}
+.validator .over{font-size:20px;line-height:1.4;color:#fff;max-width:34ch;text-shadow:0 1px 3px rgba(0,0,0,.4)}
+.validator .rechts{flex:none;width:300px;display:flex;flex-direction:column;align-items:stretch;gap:10px}
+.validator .rechts .label{font-size:var(--n4);font-weight:500;color:#dfe3ea;text-shadow:none;background:none;padding:0;text-transform:none;letter-spacing:0}
+.validator .btn{width:100%}
+.validator .btn.profiel{min-height:54px;padding:0 16px;gap:12px;justify-content:flex-start;background:rgba(255,255,255,.18);color:#fff;font-size:19px;font-weight:500;box-shadow:none}
+.validator .btn.profiel::before{content:"";flex:none;width:22px;height:22px;border-radius:50%;box-sizing:border-box;border:2px solid currentColor}
+.validator .btn.profiel.aan{background:#fff;color:var(--blue);font-weight:700;box-shadow:inset 0 0 0 2px var(--blue)}
+.validator .btn.profiel.aan::before{background:radial-gradient(circle,var(--blue) 0 4.5px,transparent 5.5px)}
+.validator .btn.vraag{margin-top:6px;min-height:64px;justify-content:center;font-size:20px;font-weight:700}
+.validator .btn.vraag:disabled{background:rgba(255,255,255,.12);color:rgba(255,255,255,.55);box-shadow:inset 0 0 0 1.5px rgba(255,255,255,.25);opacity:1}
+.validator .btn.vraag.bezig{gap:12px;color:#fff}
+.validator .btn.vraag .hi{width:28px;height:28px}
+.validator .said{font-size:20px;line-height:1.5;color:var(--ink);padding:22px 24px 26px;display:flex;flex-direction:column;gap:14px}
+.validator .said p{margin:0}
+.validator .said.old{color:var(--grijs4)}
+.validator .said .meta{order:-1;font-size:var(--n4);color:var(--grijs4)}
+
 /* ---------- de klassen van dit thema ----------
    Opbouw: #stage, .bar (.tabs, .tab, .meta, .pill), .cols, .col, .hoofd, .second(.up), .second-bar, .chev,
    .strook (.staand, .teller(.leeg), .nieuw(.uit)), .klap, .col-head (.count), .main, .empty.
@@ -200,4 +228,5 @@ html,body,#stage,.bar{background:var(--achter)}
    Knoppen en velden: .btn(.primary), .soon, .veld (.ph, .rec-btn), .talk, .nieuw-plus.
    Chat: .stem.luistert|.spreekt|.wacht (.naam > b, .wave met 28 lege <i>), .berichten, .bericht.vg|.team.
    Sessie: .second.bezig|.fout, .flow-staat (.draai, .let), .flow-topic, .stappen (i.af, i.nu), .stap, .flow-zin(.bezig|.fout).
+   Blik van buiten: .validator, .beeld(.leeg), .links (.naam, .over), .rechts (.label, .btn.profiel(.aan), .btn.vraag(.bezig)), .said(.old) (.meta).
    Iconen: .hi, een inline Heroicon (24 outline) uit assets/icons/heroicons. Zie scherm/README.md. */
