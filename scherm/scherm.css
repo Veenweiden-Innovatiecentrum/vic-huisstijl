@@ -207,7 +207,7 @@ html,body,#stage,.bar{background:var(--achter)}
    (span.label, button.btn.profiel per profiel, gekozen = .aan; button.btn.vraag, uit tot er een profiel gekozen is).
    De foto wordt naar links donkerder gemaakt zodat witte tekst leesbaar blijft. Daaronder .said: de reactie in alinea's. */
 .validator{background:#fff;border-radius:var(--r);overflow:hidden;box-shadow:var(--schaduw-op)}
-.validator .beeld{position:relative;isolation:isolate;display:flex;justify-content:space-between;align-items:stretch;gap:28px;min-height:250px;padding:22px 22px 22px 24px;background-color:var(--blue);background-position:center;background-size:cover;background-repeat:no-repeat}
+.validator .beeld{position:relative;isolation:isolate;display:flex;justify-content:space-between;align-items:stretch;gap:28px;min-height:340px;padding:22px 22px 22px 24px;background-color:var(--blue);background-position:center;background-size:cover;background-repeat:no-repeat}
 .validator .beeld:not(.leeg)::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,rgba(15,22,40,.72) 0%,rgba(15,22,40,.38) 45%,rgba(15,22,40,.12) 70%,rgba(15,22,40,.18) 100%)}
 .validator .links{flex:1;min-width:0;display:flex;flex-direction:column;align-items:flex-start;gap:14px}
 .validator .naam{font-size:var(--n2);font-weight:700;letter-spacing:.02em;text-transform:uppercase;line-height:1.2;color:#fff;background:var(--blue);padding:4px 16px;border-radius:10px}
@@ -220,8 +220,8 @@ html,body,#stage,.bar{background:var(--achter)}
 .validator .btn.profiel::before{content:"";flex:none;width:22px;height:22px;border-radius:50%;box-sizing:border-box;border:2px solid currentColor}
 .validator .btn.profiel.aan{background:#fff;color:var(--blue);font-weight:700;box-shadow:inset 0 0 0 2px var(--blue)}
 .validator .btn.profiel.aan::before{background:radial-gradient(circle,var(--blue) 0 4.5px,transparent 5.5px)}
-/* een profiel dat nog volgt: wel te zien, niet te kiezen; lager, donker doorzichtig met een dunne rand en een gestippeld rondje (Tim, 15 december) */
-.validator .btn.profiel.volgt,.validator .btn.profiel.volgt:disabled{min-height:44px;font-size:17px;font-weight:400;background:rgba(15,22,40,.45);color:rgba(255,255,255,.85);box-shadow:inset 0 0 0 1.5px rgba(255,255,255,.35);cursor:default;opacity:1}
+/* een profiel dat nog volgt: wel te zien, niet te kiezen; even groot, maar donker doorzichtig met een dunne rand en een gestippeld rondje (Tim, 15 december) */
+.validator .btn.profiel.volgt,.validator .btn.profiel.volgt:disabled{min-height:54px;font-size:19px;font-weight:400;background:rgba(15,22,40,.45);color:rgba(255,255,255,.85);box-shadow:inset 0 0 0 1.5px rgba(255,255,255,.35);cursor:default;opacity:1}
 .validator .btn.profiel.volgt::before{border-style:dashed;opacity:.7}
 .validator .btn.vraag{margin-top:6px;min-height:64px;justify-content:center;font-size:20px;font-weight:700}
 .validator .btn.vraag:disabled{background:rgba(255,255,255,.12);color:rgba(255,255,255,.55);box-shadow:inset 0 0 0 1.5px rgba(255,255,255,.25);opacity:1}
