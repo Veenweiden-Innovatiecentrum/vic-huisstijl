@@ -35,7 +35,8 @@
 html,body,#stage,.bar{background:var(--achter)}
 .bar{gap:22px}
 .bar h1{color:#fff}
-.bar img{background:#fff;border-radius:8px;padding:6px 10px}
+/* in de balk alleen het beeldmerk, in de versie voor donker: assets/logo/VIC_Beeldmerk-op-donker.svg; geen wit vlak erachter */
+.bar img{background:transparent;padding:0;height:72px}
 .bar .meta{gap:12px;color:#c9ccd1}
 .bar .meta label{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
 .tabs{margin-left:8px;gap:8px}
