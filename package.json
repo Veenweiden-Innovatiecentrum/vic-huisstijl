@@ -49,6 +49,11 @@
   "peerDependencies": {
     "react": ">=18"
   },
+  "peerDependenciesMeta": {
+    "react": {
+      "optional": true
+    }
+  },
   "scripts": {
     "test": "node scripts/check-tokens.mjs && node scripts/check-components.mjs"
   },
