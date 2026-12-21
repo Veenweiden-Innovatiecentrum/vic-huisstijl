@@ -232,6 +232,18 @@ html,body,#stage,.bar{background:var(--achter)}
 .validator .said.old{color:var(--grijs4)}
 .validator .said .meta{order:-1;font-size:var(--n4);color:var(--grijs4)}
 
+/* ---------- aanraken én muis (Tim, 21 december) ----------
+   Het scherm is een aanraakscherm, en werkt ook achter de computer. Regel: alles werkt met tikken; een muis mag iets
+   extra's geven, maar je hebt hem nergens voor nodig. Daarom geen informatie of kleur die alleen bij aanwijzen verschijnt
+   (wie :hover gebruikt, zet het in @media (hover:hover)). Elke tik krijgt meteen antwoord: wat je aanraakt, drukt even in.
+   Geen blauwe flits van de browser en geen wachttijd voor een dubbele tik. Met de Tab-toets zie je waar je bent. */
+button,.btn,.tab,.klap,.second-bar,.strook,.rec-btn,.nieuw-plus,.vers{-webkit-tap-highlight-color:transparent;touch-action:manipulation}
+.btn,.tab,.klap,.rec-btn,.nieuw-plus,.vers{transition:transform .08s ease-out,filter .08s ease-out}
+.btn:not(:disabled):active,.tab:not(:disabled):active,.klap:active,.rec-btn:not(:disabled):active,.nieuw-plus:active,.vers:not(:disabled):active{transform:scale(.96);filter:brightness(.92)}
+.second-bar:active,.strook:active{filter:brightness(.95)}
+:is(button,.btn,.tab,a,select,textarea,input):focus-visible{outline:4px solid rgba(29,49,118,.55);outline-offset:3px}
+@media (prefers-reduced-motion:reduce){.btn,.tab,.klap,.rec-btn,.nieuw-plus,.vers{transition:none}.btn:not(:disabled):active,.tab:not(:disabled):active,.klap:active,.rec-btn:not(:disabled):active,.nieuw-plus:active,.vers:not(:disabled):active{transform:none}}
+
 /* ---------- de klassen van dit thema ----------
    Opbouw: #stage, .bar (.tabs, .tab, .meta, .pill), .cols, .col, .hoofd, .second(.up), .second-bar, .chev,
    .strook (.staand, .teller(.leeg), .nieuw(.uit)), .klap, .col-head (.count), .main, .empty.
