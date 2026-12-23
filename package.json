@@ -45,7 +45,8 @@
     "scherm/",
     "assets/icons/heroicons/",
     "assets/logo/VIC_Beeldmerk-op-donker.svg",
-    "assets/logo/VIC_Beeldmerk-wit.svg"
+    "assets/logo/VIC_Beeldmerk-wit.svg",
+    "assets/logo/VIC_Beeldmerk.svg"
   ],
   "sideEffects": [
     "**/*.css"
