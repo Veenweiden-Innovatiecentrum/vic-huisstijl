@@ -43,7 +43,7 @@ html,body,#stage,.bar{background:var(--achter)}
 .tab{flex:none;height:68px;border:0;border-radius:var(--r);background:var(--balk-knop);color:var(--balk-tekst);font-weight:500;padding:0 20px}
 .tab[aria-current="true"]{background:#fff;color:var(--blue);font-weight:700;box-shadow:0 2px 6px rgba(0,0,0,.25)}
 .tab:disabled{background:transparent;color:#80858c;box-shadow:inset 0 0 0 1.5px #3a3c40}
-.bar select{height:56px;background:#fff;border:1.5px solid var(--veld-rand);border-radius:var(--r);box-shadow:var(--schaduw-in);padding:0 12px}
+.bar select{height:64px;background:#fff;border:1.5px solid var(--veld-rand);border-radius:var(--r);box-shadow:var(--schaduw-in);padding:0 12px}
 .bar .pill{border-radius:var(--r);border:0;background:var(--balk-knop);color:var(--balk-tekst)}
 
 /* ---------- 3 · kolommen, koppen en stroken ---------- */
@@ -79,15 +79,15 @@ html,body,#stage,.bar{background:var(--achter)}
 /* geen stippellijn bij wat het team zelf open- of dichtzette */
 .col.door-team .strook,.col.door-team .hoofd{outline:none}
 /* het inklappijltje: alleen het icoon, zonder rand of rondje */
-.klap{border:0;background:transparent;color:var(--blue);width:60px;height:60px}
+.klap{border:0;background:transparent;color:var(--blue);width:64px;height:64px}
 .klap .hi{width:32px;height:32px}
 .second-bar .chev{display:grid;place-items:center}
 .second-bar .chev .hi{width:30px;height:30px}
-.nieuw-plus{position:absolute;top:18px;right:84px;width:60px;height:60px;border:0;border-radius:50%;background:transparent;color:var(--blue);display:grid;place-items:center;padding:0;cursor:pointer}
+.nieuw-plus{position:absolute;top:16px;right:88px;width:64px;height:64px;border:0;border-radius:50%;background:transparent;color:var(--blue);display:grid;place-items:center;padding:0;cursor:pointer}
 .nieuw-plus .hi{width:34px;height:34px}
 /* start vers: een knop in de kop van de chat, op de plek van het plusje in de inbox. Uit = grijs.
    Loopt er een topic, dan vraagt een venster (.veil met .sheet) eerst of het zeker is. */
-.vers{position:absolute;top:18px;right:84px;width:60px;height:60px;border:0;border-radius:50%;background:transparent;color:var(--blue);display:grid;place-items:center;padding:0;cursor:pointer}
+.vers{position:absolute;top:16px;right:88px;width:64px;height:64px;border:0;border-radius:50%;background:transparent;color:var(--blue);display:grid;place-items:center;padding:0;cursor:pointer}
 .vers .hi{width:32px;height:32px}
 .vers:disabled{color:#a3a8af;cursor:default}
 .col.dicht .vers{display:none}
@@ -161,7 +161,7 @@ html,body,#stage,.bar{background:var(--achter)}
 .talk{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
 .talk .veld{grid-column:1 / -1;height:120px;min-height:120px}
 .talk .veld textarea{height:100%;box-sizing:border-box}
-.talk .btn{flex-direction:column;justify-content:center;gap:6px;min-height:60px;padding:8px 12px;text-align:center;font-size:19px;line-height:1.2;width:auto}
+.talk .btn{flex-direction:column;justify-content:center;gap:6px;min-height:64px;padding:8px 12px;text-align:center;font-size:19px;line-height:1.2;width:auto}
 .talk .btn .soon{margin-left:0;font-size:13px}
 
 /* ---------- het vlak sessie (Tim, 15 december) ----------
@@ -216,12 +216,12 @@ html,body,#stage,.bar{background:var(--achter)}
 .validator .rechts{flex:none;width:300px;display:flex;flex-direction:column;align-items:stretch;gap:10px}
 .validator .rechts .label{font-size:var(--n4);font-weight:500;color:#fff;text-shadow:0 1px 4px rgba(0,0,0,.7);background:none;padding:0;text-transform:none;letter-spacing:0}
 .validator .btn{width:100%}
-.validator .btn.profiel{min-height:54px;padding:0 16px;gap:12px;justify-content:flex-start;background:rgba(255,255,255,.18);color:#fff;font-size:19px;font-weight:500;box-shadow:none}
+.validator .btn.profiel{min-height:64px;padding:0 16px;gap:12px;justify-content:flex-start;background:rgba(255,255,255,.18);color:#fff;font-size:19px;font-weight:500;box-shadow:none}
 .validator .btn.profiel::before{content:"";flex:none;width:22px;height:22px;border-radius:50%;box-sizing:border-box;border:2px solid currentColor}
 .validator .btn.profiel.aan{background:#fff;color:var(--blue);font-weight:700;box-shadow:inset 0 0 0 2px var(--blue)}
 .validator .btn.profiel.aan::before{background:radial-gradient(circle,var(--blue) 0 4.5px,transparent 5.5px)}
 /* een profiel dat nog volgt: wel te zien, niet te kiezen; even groot, maar donker doorzichtig met een dunne rand en een gestippeld rondje (Tim, 15 december) */
-.validator .btn.profiel.volgt,.validator .btn.profiel.volgt:disabled{min-height:54px;font-size:19px;font-weight:400;background:rgba(15,22,40,.45);color:rgba(255,255,255,.85);box-shadow:inset 0 0 0 1.5px rgba(255,255,255,.35);cursor:default;opacity:1}
+.validator .btn.profiel.volgt,.validator .btn.profiel.volgt:disabled{min-height:64px;font-size:19px;font-weight:400;background:rgba(15,22,40,.45);color:rgba(255,255,255,.85);box-shadow:inset 0 0 0 1.5px rgba(255,255,255,.35);cursor:default;opacity:1}
 .validator .btn.profiel.volgt::before{border-style:dashed;opacity:.7}
 .validator .btn.vraag{margin-top:6px;min-height:64px;justify-content:center;font-size:20px;font-weight:700}
 .validator .btn.vraag:disabled{background:rgba(255,255,255,.12);color:rgba(255,255,255,.55);box-shadow:inset 0 0 0 1.5px rgba(255,255,255,.25);opacity:1}
@@ -233,11 +233,14 @@ html,body,#stage,.bar{background:var(--achter)}
 .validator .said .meta{order:-1;font-size:var(--n4);color:var(--grijs4)}
 
 /* ---------- aanraken én muis (Tim, 21 december) ----------
-   Het scherm is een aanraakscherm, en werkt ook achter de computer. Regel: alles werkt met tikken; een muis mag iets
-   extra's geven, maar je hebt hem nergens voor nodig. Daarom geen informatie of kleur die alleen bij aanwijzen verschijnt
-   (wie :hover gebruikt, zet het in @media (hover:hover)). Elke tik krijgt meteen antwoord: wat je aanraakt, drukt even in.
+   Het scherm is een groot aanraakscherm voor een groep, zonder muis en toetsenbord: alleen aanraken en praten (Tim,
+   23 december 2026). Daarom nergens :hover of een tooltip, ook niet voor een muis: wat je moet weten staat er of komt na
+   één tik. Raakvlakken minstens 64 px. Elke tik krijgt meteen antwoord: wat je aanraakt, drukt even in.
    Geen blauwe flits van de browser en geen wachttijd voor een dubbele tik. Met de Tab-toets zie je waar je bent. */
 button,.btn,.tab,.klap,.second-bar,.strook,.rec-btn,.nieuw-plus,.vers{-webkit-tap-highlight-color:transparent;touch-action:manipulation}
+/* met een muis: een handje boven alles wat je kunt aantikken (Tim: beide manieren blijven bestaan) */
+button:not(:disabled),.btn:not(:disabled),.tab,summary,a[href]{cursor:pointer}
+label:has(> input[type=checkbox]){cursor:pointer} /* apart: een oudere browser zonder :has() slaat alleen deze regel over */
 .btn,.tab,.klap,.rec-btn,.nieuw-plus,.vers{transition:transform .08s ease-out,filter .08s ease-out}
 .btn:not(:disabled):active,.tab:not(:disabled):active,.klap:active,.rec-btn:not(:disabled):active,.nieuw-plus:active,.vers:not(:disabled):active{transform:scale(.96);filter:brightness(.92)}
 .second-bar:active,.strook:active{filter:brightness(.95)}
