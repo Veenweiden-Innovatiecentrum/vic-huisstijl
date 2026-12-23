@@ -40,3 +40,11 @@ Gedeelde platformbalk voor hub, gids en VIA | Collect (vic-platform#61): VIC-bee
 ```
 
 `onUitloggen` heeft voorrang op `uitlogUrl` ("Uitloggen" rendert dan als `<button>` in plaats van `<a href>`) — zelfde href/onClick-keuze als `Button`. Toegankelijk: `aria-expanded` op de accountknop, Escape sluit het menu (focus terug naar de knop), een klik buiten het menu sluit het, en alles is met het toetsenbord te bedienen.
+
+**Vorm "app"** — dezelfde balk als in de apps en de hub (sinds v0.6.0). Een app zet dit zelf aan; zonder `vorm` blijft de kleine balk:
+
+```jsx
+<PlatformBalk vorm="app" appNaam="Fieldguide" naam={naam} email={email} uitlogUrl="/api/auth/signout">
+  <LanguageToggle />
+</PlatformBalk>
+```

@@ -122,6 +122,9 @@ const indexJs = files['components/core/index.js'];
 ok('index.js exporteert Button', /export\s*\{\s*Button\s*\}/.test(indexJs));
 ok('index.js exporteert DataTable', /export\s*\{\s*DataTable\s*\}/.test(indexJs));
 ok('index.js exporteert PlatformBalk', /export\s*\{\s*PlatformBalk\s*\}/.test(indexJs));
+// vorm="app" is een keuze van de app zelf: zonder vorm blijft de klasse weg (VIA | Collect verandert niet)
+ok("PlatformBalk kent vorm, standaard 'klein'", /vorm\s*=\s*'klein'/.test(files['components/core/PlatformBalk.js']));
+ok("vic-platformbalk--app alleen bij vorm 'app'", /vorm === 'app' \? 'vic-platformbalk--app' : ''/.test(files['components/core/PlatformBalk.js']));
 
 // 4b. className: consumer mag eigen classes toevoegen zonder de vic-klassen te wissen
 // (regressie: ...rest ná className gespreid overschrijft className stilletjes — zie PR #7-review)

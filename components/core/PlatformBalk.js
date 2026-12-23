@@ -41,6 +41,7 @@ export function PlatformBalk({
   children,
   className,
   style,
+  vorm = 'klein',
 }) {
   const [menuOpen, setMenuOpen] = useState(false);
   const accountRef = useRef(null);
@@ -73,7 +74,7 @@ export function PlatformBalk({
     if (fn) fn();
   };
 
-  const classes = ['vic-platformbalk', className].filter(Boolean).join(' ');
+  const classes = ['vic-platformbalk', vorm === 'app' ? 'vic-platformbalk--app' : '', className].filter(Boolean).join(' ');
   const wieToont = naam || email;
 
   return React.createElement(
