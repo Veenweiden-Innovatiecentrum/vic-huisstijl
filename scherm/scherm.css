@@ -239,7 +239,8 @@ html,body,#stage,.bar{background:var(--achter)}
    Geen blauwe flits van de browser en geen wachttijd voor een dubbele tik. Met de Tab-toets zie je waar je bent. */
 button,.btn,.tab,.klap,.second-bar,.strook,.rec-btn,.nieuw-plus,.vers{-webkit-tap-highlight-color:transparent;touch-action:manipulation}
 /* met een muis: een handje boven alles wat je kunt aantikken (Tim: beide manieren blijven bestaan) */
-button:not(:disabled),.btn:not(:disabled),.tab,summary,a[href],label:has(> input[type=checkbox]){cursor:pointer}
+button:not(:disabled),.btn:not(:disabled),.tab,summary,a[href]{cursor:pointer}
+label:has(> input[type=checkbox]){cursor:pointer} /* apart: een oudere browser zonder :has() slaat alleen deze regel over */
 .btn,.tab,.klap,.rec-btn,.nieuw-plus,.vers{transition:transform .08s ease-out,filter .08s ease-out}
 .btn:not(:disabled):active,.tab:not(:disabled):active,.klap:active,.rec-btn:not(:disabled):active,.nieuw-plus:active,.vers:not(:disabled):active{transform:scale(.96);filter:brightness(.92)}
 .second-bar:active,.strook:active{filter:brightness(.95)}
