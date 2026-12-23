@@ -1,6 +1,6 @@
 {
   "name": "@veenweiden-innovatiecentrum/vic-huisstijl",
-  "version": "0.4.2",
+  "version": "0.5.0",
   "description": "VIC-huisstijl als design tokens (CSS-variabelen) en kerncomponenten (React): kleuren, typografie, spacing en fonts uit het VIC huisstijl 2024-handboek, plus Button, DataTable en PlatformBalk.",
   "license": "UNLICENSED",
   "repository": {
@@ -45,7 +45,8 @@
     "scherm/",
     "assets/icons/heroicons/",
     "assets/logo/VIC_Beeldmerk-op-donker.svg",
-    "assets/logo/VIC_Beeldmerk-wit.svg"
+    "assets/logo/VIC_Beeldmerk-wit.svg",
+    "assets/logo/VIC_Beeldmerk.svg"
   ],
   "sideEffects": [
     "**/*.css"
