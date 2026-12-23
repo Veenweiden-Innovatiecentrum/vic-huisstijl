@@ -31,5 +31,5 @@ thema mee te nemen.
 
 ## Het logo
 
-In de balk staat alleen het beeldmerk, de gewone versie voor een lichte ondergrond: `assets/logo/VIC_Beeldmerk.png`
+In de balk staat alleen het beeldmerk, de gewone versie voor een lichte ondergrond: `assets/logo/VIC_Beeldmerk.svg` (of de png)
 (sinds 23 december 2026, toen het thema wit werd). De versie voor donker wordt in dit thema niet meer gebruikt.

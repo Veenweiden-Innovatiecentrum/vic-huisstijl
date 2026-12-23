@@ -38,7 +38,7 @@
 html,body,#stage,.bar{background:var(--achter)}
 .bar{gap:22px}
 .bar h1{color:var(--blue)}
-/* in de balk alleen het beeldmerk, de gewone versie voor een lichte ondergrond: assets/logo/VIC_Beeldmerk.png. Niet de versie voor donker. */
+/* in de balk alleen het beeldmerk, de gewone versie voor een lichte ondergrond: assets/logo/VIC_Beeldmerk.svg. Niet de versie voor donker. */
 .bar img{background:transparent;padding:0;height:72px}
 .bar .meta{gap:12px;color:var(--grijs4)}
 .bar .meta label{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
