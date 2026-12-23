@@ -117,6 +117,31 @@
   .vic-platformbalk__appnaam { display: none; }
 }
 
+/* vorm="app": dezelfde vorm als de apps en de hub (Tim, 23-12-2026). Een app zet dit zelf aan,
+   zodat een app die het niet vraagt (zoals VIA | Collect) niet ongemerkt verandert. */
+.vic-platformbalk--app { height: 84px; padding: 0 28px; gap: 16px; border-bottom: 0; }
+.vic-platformbalk--app .vic-platformbalk__merk { gap: 16px; }
+.vic-platformbalk--app .vic-platformbalk__logo { width: 46px; height: 50px; }
+.vic-platformbalk--app .vic-platformbalk__appnaam {
+  display: inline;
+  font-size: 24px;
+  font-weight: 700;
+  letter-spacing: -0.01em;
+  text-transform: none;
+  color: var(--vic-blue);
+}
+.vic-platformbalk--app .vic-platformbalk__avatar { width: 52px; height: 52px; border: 0; font-size: 16px; }
+@media (max-width: 640px) {
+  .vic-platformbalk--app { height: 64px; padding: 0 14px; }
+  .vic-platformbalk--app .vic-platformbalk__logo { width: 36px; height: 40px; }
+  .vic-platformbalk--app .vic-platformbalk__appnaam { display: inline; font-size: 17px; }
+  .vic-platformbalk--app .vic-platformbalk__avatar { width: 44px; height: 44px; }
+}
+@media (max-width: 380px) {
+  .vic-platformbalk--app { gap: 8px; padding: 0 10px; }
+  .vic-platformbalk--app .vic-platformbalk__appnaam { display: none; }
+}
+
 .vic-platformbalk__midden {
   flex: 1 1 auto;
   min-width: 0;

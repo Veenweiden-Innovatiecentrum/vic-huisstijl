@@ -148,6 +148,7 @@ die gesynchroniseerd moet blijven met de tokens, en de props-API blijft ongewijz
 | `children` | `ReactNode` | — | Inhoud van de knop |
 | `className` | `string` | — | Extra class(es), toegevoegd náást de `vic-btn`-klassen (niet in plaats ervan) |
 | `style` | `CSSProperties` | — | Extra inline stijl |
+| `vorm` | `'klein' \| 'app'` | `'klein'` | `'app'` geeft dezelfde vorm als de apps en de hub: 84 px hoog, groter beeldmerk, appnaam in VIC-blauw, geen lijn eronder; op de telefoon 64 px en tot 380 px breed alleen het beeldmerk. Een app zet dit zelf aan |
 | `onClick` | `() => void` | — | Klik-handler |
 | `disabled` | `boolean` | — | Uitgeschakeld |
 
@@ -310,6 +311,8 @@ gelden ook hier:
   handboek — of het handboek wordt eerst bewust aangepast, nooit stilzwijgend.
 
 ## Status
+
+`v0.6.0` (23-12-2026): `PlatformBalk` kent `vorm="app"`: dezelfde balk als in de apps en de hub (Tim). Het is een keuze die een app zelf aanzet; zonder `vorm` blijft de balk zoals hij was, dus VIA | Collect verandert niet.
 
 `v0.4.1` (27-08-2026): `ButtonProps` staat native knop-/link-attributen toe
 (`title`, `aria-*`, `type`, `target`, `rel`, ...) — de implementatie spreidde ze

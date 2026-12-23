@@ -39,6 +39,13 @@ export interface PlatformBalkProps {
   /** Extra class(es), toegevoegd naast (niet in plaats van) de
    * vic-platformbalk-klasse. */
   className?: string;
+  /**
+   * 'klein' (standaard): de smalle balk met de appnaam in kleine groene hoofdletters.
+   * 'app': dezelfde vorm als de apps en de hub (Tim, 23-12-2026): 84 px hoog, een groter
+   * beeldmerk met de appnaam in VIC-blauw ernaast, geen lijn eronder. Op een telefoon
+   * 64 px hoog, en tot 380 px breed alleen het beeldmerk. Een app zet dit zelf aan.
+   */
+  vorm?: 'klein' | 'app';
   style?: CSSProperties;
 }
 
