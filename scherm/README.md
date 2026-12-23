@@ -5,8 +5,10 @@ Conceptbuilder en later de Sessionrecorder. Het bestand is `scherm.css`.
 
 ## Wat het doet
 
-- **Achtergrond en vlakken:** heel donker grijs, met de kolommen als lichte vlakken erop. Wit is alleen voor inhoud
-  die je leest: een kaart, een bericht, een document.
+- **Achtergrond en vlakken:** wit, met de kolommen in de lichtste tint groen (`--vic-green-pale`) en het tweede vlak
+  in zachtgroen (`--vic-green-soft`). Kaarten en documenten zijn wit met een dunne lijn. Tussen de balk en de kolommen
+  zit dezelfde ruimte als tussen de kolommen, zodat geen ronde hoek wordt afgesneden. Tim koos op 23 december 2026
+  voor wit, ook op het grote scherm: "een veel, veel rustiger beeld". Het donkere thema vervalt.
 - **Vier niveaus van tekst:** 1 wat je ziet als je even kijkt (groot, blauw), 2 waar je bent (koppen), 3 wat je leest,
   4 wat erbij hoort (klein, grijs). De maten staan als `--n1` tot en met `--n4`.
 - **Eén afronding** (`--r`) voor alles binnen een vlak.
@@ -29,7 +31,5 @@ thema mee te nemen.
 
 ## Het logo
 
-In de balk staat alleen het beeldmerk, in de versie voor donker: `assets/logo/VIC_Beeldmerk-op-donker.svg`.
-De V en de punt houden hun eigen groen en rood, het blauwe "ic" is wit. Het handboek schrijft op donker een
-helemaal wit logo voor (`VIC_Beeldmerk-wit.svg`); Tim koos op 15 december 2026 bewust voor deze versie, omdat het
-scherm zwart is en geen donkerblauw, en het witte logo daarop vlak oogt.
+In de balk staat alleen het beeldmerk, de gewone versie voor een lichte ondergrond: `assets/logo/VIC_Beeldmerk.png`
+(sinds 23 december 2026, toen het thema wit werd). De versie voor donker wordt in dit thema niet meer gebruikt.
