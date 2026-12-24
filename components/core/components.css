@@ -117,28 +117,30 @@
   .vic-platformbalk__appnaam { display: none; }
 }
 
-/* vorm="app": dezelfde vorm als de apps en de hub (Tim, 23-12-2026). Een app zet dit zelf aan,
-   zodat een app die het niet vraagt (zoals VIA | Collect) niet ongemerkt verandert. */
-.vic-platformbalk--app { height: 84px; padding: 0 28px; gap: 16px; border-bottom: 0; }
-.vic-platformbalk--app .vic-platformbalk__merk { gap: 16px; }
-.vic-platformbalk--app .vic-platformbalk__logo { width: 46px; height: 50px; }
+/* vorm="app": dezelfde balk als de apps en de hub, op het raster uit tokens/spacing.css (--vic-balk,
+   --vic-rand, --vic-logo-b/h). Een app zet dit zelf aan, zodat een app die het niet vraagt
+   (zoals VIA | Collect) niet ongemerkt verandert. */
+.vic-platformbalk--app {
+  box-sizing: border-box;
+  height: var(--vic-balk);
+  padding: 0 var(--vic-rand);
+  gap: var(--vic-balk-tussen);
+  border-bottom: 0;
+}
+.vic-platformbalk--app .vic-platformbalk__merk { gap: var(--vic-balk-tussen); }
+.vic-platformbalk--app .vic-platformbalk__logo { width: var(--vic-logo-b); height: var(--vic-logo-h); object-fit: contain; }
 .vic-platformbalk--app .vic-platformbalk__appnaam {
   display: inline;
-  font-size: 24px;
+  font-size: var(--vic-balk-naam);
   font-weight: 700;
   letter-spacing: -0.01em;
   text-transform: none;
+  white-space: nowrap;
   color: var(--vic-blue);
 }
-.vic-platformbalk--app .vic-platformbalk__avatar { width: 52px; height: 52px; border: 0; font-size: 16px; }
-@media (max-width: 640px) {
-  .vic-platformbalk--app { height: 64px; padding: 0 14px; }
-  .vic-platformbalk--app .vic-platformbalk__logo { width: 36px; height: 40px; }
-  .vic-platformbalk--app .vic-platformbalk__appnaam { display: inline; font-size: 17px; }
-  .vic-platformbalk--app .vic-platformbalk__avatar { width: 44px; height: 44px; }
-}
+.vic-platformbalk--app .vic-platformbalk__avatar { width: var(--vic-balk-rond); height: var(--vic-balk-rond); border: 0; font-size: 16px; }
+/* heel smal: alleen het logo, zodat de knoppen rechts erop passen */
 @media (max-width: 380px) {
-  .vic-platformbalk--app { gap: 8px; padding: 0 10px; }
   .vic-platformbalk--app .vic-platformbalk__appnaam { display: none; }
 }
 
