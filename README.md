@@ -312,6 +312,8 @@ gelden ook hier:
 
 ## Status
 
+`v0.7.0` (24-12-2026): het raster van de balk als tokens (`--vic-balk`, `--vic-rand`, `--vic-logo-b`, `--vic-logo-h`, `--vic-balk-naam`, `--vic-balk-rond`, `--vic-balk-tussen` in `tokens/spacing.css`): overal dezelfde balkhoogte en logoplek, en de inhoud begint op de lijn van het logo. Tot 1920 px vaste maten (72 hoog, logo 40×44 op x 28), daarboven meegroeiend met de breedte; tot 900 px breed 64 hoog, logo 36×40 op x 14. `vorm="app"` gebruikt deze tokens.
+
 `v0.6.0` (23-12-2026): `PlatformBalk` kent `vorm="app"`: dezelfde balk als in de apps en de hub (Tim). Het is een keuze die een app zelf aanzet; zonder `vorm` blijft de balk zoals hij was, dus VIA | Collect verandert niet.
 
 `v0.4.1` (27-08-2026): `ButtonProps` staat native knop-/link-attributen toe

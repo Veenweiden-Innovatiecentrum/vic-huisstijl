@@ -85,5 +85,11 @@ const alphas = [...spacingCss.matchAll(/rgba\([^)]*,\s*(0\.\d+)\)/g)];
 ok('schaduwen terughoudend (alpha ≤ 0.16)',
    alphas.length > 0 && alphas.every((m) => Number(m[1]) <= 0.16));
 
+// het raster van de balk (24-12-2026): overal dezelfde balk, logoplek en rand
+console.log('\n== Raster van de balk ==');
+for (const t of ['--vic-balk', '--vic-rand', '--vic-logo-b', '--vic-logo-h', '--vic-balk-naam', '--vic-balk-rond', '--vic-balk-tussen'])
+  ok(`${t} staat in tokens/spacing.css, ook voor de telefoon`, (spacingCss.match(new RegExp(`${t}:`, 'g')) || []).length === 2);
+ok('balk 72 px en logo op x 28 tot 1920 breed', /--vic-balk:\s*max\(72px, 3\.75vw\)/.test(spacingCss) && /--vic-rand:\s*max\(28px, 1\.4583vw\)/.test(spacingCss));
+
 console.log(`\n${failures === 0 ? 'ALLE CHECKS GESLAAGD' : `${failures} CHECK(S) GEFAALD`}`);
 process.exit(failures === 0 ? 0 : 1);

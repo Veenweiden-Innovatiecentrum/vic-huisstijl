@@ -28,3 +28,30 @@
   --container: 1140px;
   --container-narrow: 760px;
 }
+
+/* ---- Het raster van de balk (24-12-2026) ----
+   Eén lijn door alle apps en sites van het VIC: de balk is overal even hoog, het logo staat
+   overal op dezelfde plek en de inhoud begint links op de lijn van het logo en eindigt rechts
+   op dezelfde afstand (--vic-rand). Tot 1920 px breed vaste maten; daarboven groeit alles mee
+   met de breedte (breedte / 1920). Een telefoon (tot 900 px, dezelfde grens als de apps)
+   heeft eigen, vaste maten. */
+:root {
+  --vic-balk: max(72px, 3.75vw);          /* hoogte van de balk */
+  --vic-rand: max(28px, 1.4583vw);        /* x van het logo = linker- en rechterrand van de inhoud */
+  --vic-logo-b: max(40px, 2.0833vw);      /* breedte van het beeldmerk */
+  --vic-logo-h: max(44px, 2.2917vw);      /* hoogte van het beeldmerk */
+  --vic-balk-naam: max(22px, 1.1458vw);   /* de naam naast het logo */
+  --vic-balk-rond: max(48px, 2.5vw);      /* het accountrondje */
+  --vic-balk-tussen: max(16px, 0.8333vw); /* ruimte tussen de delen van de balk */
+}
+@media (max-width: 899px) {
+  :root {
+    --vic-balk: 64px;
+    --vic-rand: 14px;
+    --vic-logo-b: 36px;
+    --vic-logo-h: 40px;
+    --vic-balk-naam: 17px;
+    --vic-balk-rond: 44px;
+    --vic-balk-tussen: 12px;
+  }
+}
